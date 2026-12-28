@@ -818,6 +818,39 @@ a {
   transform: translateY(-2px);
 }
 
+.capability-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 36px);
+  align-items: baseline;
+  margin-top: 44px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.capability-row-list {
+  display: contents;
+  list-style: none;
+}
+
+.capability-row-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 0.9375rem;
+  color: var(--text-primary);
+}
+
+.capability-row-list li::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 0;
+  background: var(--accent-stem);
+  flex-shrink: 0;
+  transform: translateY(-2px);
+}
+
 /* ---------- Studio CTA Band & Footer ---------- */
 .cta-section {
   padding: clamp(56px, 7vw, 104px) 0 clamp(72px, 8vw, 112px);
@@ -1035,9 +1068,13 @@ a {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
-  .capabilities-grid {
+  .capabilities-grid,
+  .capability-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 36px 28px;
+  }
+  .capability-row {
+    gap: 18px 28px;
   }
 }
 
@@ -1079,9 +1116,13 @@ a {
 }
 
 @media (max-width: 600px) {
-  .capabilities-grid {
+  .capabilities-grid,
+  .capability-row {
     grid-template-columns: 1fr;
     gap: 32px;
+  }
+  .capability-row {
+    gap: 14px;
   }
   .modal-meta-grid,
   .form-row-2 {
