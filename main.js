@@ -339,93 +339,122 @@
     });
   }
 
-  // --- Statistics Marquee Digit Scramble Motion ---
+  // --- Statistics Marquee Logical Count-Up Motion ---
   const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const statsBand = document.querySelector('.stats-marquee-band');
   const statGroups = document.querySelectorAll('.stats-marquee-group');
 
   if (!prefersReducedMotion && statsBand && statGroups.length) {
-    const scrambleTargets = Array.from(statGroups[0].querySelectorAll('.stat-val'))
-      .map((el, idx) => ({
-        idx,
-        target: el.textContent,
-        els: Array.from(statGroups)
+    function parseStatTarget(text) {
+      const m = text.match(/^([^0-9]*)(\d+(?:\.\d+)?)(.*)$/);
+      if (!m) return null;
+      const prefix = m[1];
+      const numStr = m[2];
+      const suffix = m[3];
+      const end = parseFloat(numStr);
+      const decimals = (numStr.split('.')[1] || '').length;
+      const step = decimals > 0 ? Math.pow(10, -decimals) : 1;
+      let start;
+      if (decimals > 0) {
+        start = Math.max(step, Number((end - step * 3).toFixed(decimals)));
+      } else if (end >= 90 && end <= 100) {
+        start = 90;
+      } else {
+        start = Math.max(0, end - 10);
+      }
+      const steps = [];
+      const count = Math.round((end - start) / step);
+      for (let i = 0; i <= count; i++) {
+        const val = start + i * step;
+        steps.push(`${prefix}${val.toFixed(decimals)}${suffix}`);
+      }
+      return steps;
+    }
+
+    const rollTargets = Array.from(statGroups[0].querySelectorAll('.stat-val'))
+      .map((el, idx) => {
+        const target = el.textContent;
+        const steps = parseStatTarget(target);
+        if (!steps) return null;
+        const els = Array.from(statGroups)
           .map((g) => g.querySelectorAll('.stat-val')[idx])
-          .filter(Boolean)
-      }))
-      .filter((item) => /\d/.test(item.target));
+          .filter(Boolean);
+        return { idx, target, steps, els };
+      })
+      .filter(Boolean);
 
-    const timers = new Map();
-
-    function scrambleItem(item, duration = 680) {
-      if (timers.has(item.idx)) {
-        clearInterval(timers.get(item.idx));
-      }
-      const target = item.target;
-      const digitPositions = [];
-      for (let i = 0; i < target.length; i++) {
-        if (/\d/.test(target[i])) digitPositions.push(i);
-      }
-      const start = performance.now();
-      const id = setInterval(() => {
-        const elapsed = performance.now() - start;
-        const progress = Math.min(1, elapsed / duration);
-        let out = '';
-        let dIdx = 0;
-        for (let i = 0; i < target.length; i++) {
-          const ch = target[i];
-          if (/\d/.test(ch)) {
-            const lockAt = (dIdx + 1) / digitPositions.length;
-            if (progress >= lockAt || progress >= 1) {
-              out += ch;
-            } else {
-              out += String(Math.floor(Math.random() * 10));
-            }
-            dIdx++;
-          } else {
-            out += ch;
-          }
+    // Lock minimum width so digit count changes (e.g. 9+ -> 10+) never shift the marquee
+    rollTargets.forEach((item) => {
+      item.els.forEach((el) => {
+        const w = el.getBoundingClientRect().width;
+        if (w > 0) {
+          el.style.display = 'inline-block';
+          el.style.minWidth = `${Math.ceil(w)}px`;
+          el.style.textAlign = 'right';
         }
-        item.els.forEach((el) => { el.textContent = out; });
-        if (progress >= 1) {
-          clearInterval(id);
-          timers.delete(item.idx);
-          item.els.forEach((el) => { el.textContent = target; });
-        }
-      }, 45);
-      timers.set(item.idx, id);
-    }
-
-    function runScrambleWave() {
-      scrambleTargets.forEach((item, order) => {
-        setTimeout(() => scrambleItem(item, 650), order * 140);
-      });
-    }
-
-    // Hover individual stat item for an instant crisp scramble
-    statGroups.forEach((group) => {
-      group.querySelectorAll('.stat-item').forEach((rowEl, idx) => {
-        const match = scrambleTargets.find((t) => t.idx === idx);
-        if (!match) return;
-        rowEl.addEventListener('mouseenter', () => scrambleItem(match, 520));
       });
     });
 
-    // Trigger on scroll into view
+    const timers = new Map();
+
+    function rollItem(item, duration = 900) {
+      if (timers.has(item.idx)) {
+        clearInterval(timers.get(item.idx));
+        timers.delete(item.idx);
+      }
+      const steps = item.steps;
+      if (steps.length <= 1) return;
+      let i = 0;
+      const intervalMs = Math.max(40, Math.floor(duration / steps.length));
+      item.els.forEach((el) => { el.textContent = steps[0]; });
+      const id = setInterval(() => {
+        i++;
+        if (i >= steps.length - 1) {
+          clearInterval(id);
+          timers.delete(item.idx);
+          item.els.forEach((el) => { el.textContent = item.target; });
+          return;
+        }
+        item.els.forEach((el) => { el.textContent = steps[i]; });
+      }, intervalMs);
+      timers.set(item.idx, id);
+    }
+
+    function runRollWave() {
+      rollTargets.forEach((item, order) => {
+        setTimeout(() => rollItem(item, 900), order * 55);
+      });
+    }
+
+    // Hover individual stat item for a crisp logical replay
+    statGroups.forEach((group) => {
+      group.querySelectorAll('.stat-item').forEach((rowEl, idx) => {
+        const match = rollTargets.find((t) => t.idx === idx);
+        if (!match) return;
+        rowEl.addEventListener('mouseenter', () => rollItem(match, 700));
+      });
+    });
+
+    // Trigger when scrolling into view
     if ('IntersectionObserver' in window) {
+      let lastObsRun = 0;
       const obs = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) runScrambleWave();
+          const now = Date.now();
+          if (entry.isIntersecting && now - lastObsRun > 1500) {
+            lastObsRun = now;
+            runRollWave();
+          }
         });
       }, { threshold: 0.25 });
       obs.observe(statsBand);
     }
 
-    // Initial wave + rhythmic repeat while marquee scrolls
-    runScrambleWave();
+    // Initial wave + rhythmic repeat every 4s while visible
+    runRollWave();
     setInterval(() => {
-      if (!document.hidden) runScrambleWave();
-    }, 3600);
+      if (!document.hidden) runRollWave();
+    }, 4000);
   }
 
   // Initial render
