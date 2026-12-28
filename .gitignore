@@ -1,0 +1,4 @@
+# Unused watermarked raster drafts (hero uses crisp inline SVG pattern instead)
+assets/pattern-light.png
+assets/pattern-dark.png
+.DS_Store

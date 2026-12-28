@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Felfel Dev Agency — Sharp Code. Zero Fluff.</title>
+  <meta name="description" content="Felfel Dev Agency is a Tunisian software and design studio crafting sharp web engineering, product interfaces, brand systems, and interactive 3D digital experiences." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='205 168 585 452'%3E%3Cpolygon points='592,328 594,384 634,364 630,410 672,392 668,428 714,418 572,538 454,610 216,502 450,492' fill='%23F11B24'/%3E%3Cpolygon points='716,178 778,258 726,332 718,406 680,414 686,376 644,392 646,346 602,368 604,324 694,298 740,254 674,220' fill='%231B9E54'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Felfel Dev Agency Home">
+        <!-- Exact Geometric Felfel Chili Logo Mark -->
+        <svg class="brand-emblem" viewBox="205 168 585 452" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polygon points="592,328 594,384 634,364 630,410 672,392 668,428 714,418 572,538 454,610 216,502 450,492" fill="#F11B24" />
+          <polygon points="716,178 778,258 726,332 718,406 680,414 686,376 644,392 646,346 602,368 604,324 694,298 740,254 674,220" fill="#1B9E54" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">FELFEL</span>
+          <span class="brand-sub">DEV AGENCY</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#work" class="nav-link">Selected Work</a>
+        <a href="#capabilities" class="nav-link">Capabilities</a>
+        <a href="#studio" class="nav-link">Studio</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle studio light and dark theme" title="Toggle theme">
+          <svg id="theme-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button id="open-brief-header" class="btn btn-primary btn-sm" type="button">Start a Project</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section: Full-Width Centered 3D Felfel Logo over Pattern Background -->
+    <section class="hero" aria-label="Felfel Dev Agency 3D Hero">
+      <div class="hero-pattern-bg" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-center">
+        <div class="stage-viewport" aria-label="Interactive 3D Felfel logo">
+          <canvas id="pepper-canvas" aria-label="3D beveled Felfel angular chili logo"></canvas>
+          <div id="pepper-shadow" class="pepper-shadow" aria-hidden="true"></div>
+        </div>
+
+        <h1 class="hero-title">
+          Sharp Code.<br /><span class="pepper-word">Zero Fluff.</span>
+        </h1>
+
+        <div class="hero-cta-row">
+          <a href="#work" class="btn btn-primary">
+            <span>Explore Work</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <button id="open-brief-hero" class="btn btn-secondary" type="button">Book a Call</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Auto-Scrolling Statistics Marquee Band -->
+    <section class="stats-marquee-band" aria-label="Agency Statistics">
+      <div class="stats-marquee-track">
+        <div class="stats-marquee-group">
+          <div class="stat-item"><span class="stat-val is-red">24+</span><span class="stat-lbl">Shipped Products</span></div>
+          <span class="stat-sep" aria-hidden="true"></span>
+          <div class="stat-item"><span class="stat-val">60 FPS</span><span class="stat-lbl">WebGL &amp; UI Standard</span></div>
+          <span class="stat-sep" aria-hidden="true"></span>
+          <div class="stat-item"><span class="stat-val is-green">100%</span><span class="stat-lbl">Custom Sharp Code</span></div>
+          <span class="stat-sep" aria-hidden="true"></span>
+          <div class="stat-item"><span class="stat-val">&lt; 0.4s</span><span class="stat-lbl">Avg Load Speed</span></div>
+          <span class="stat-sep" aria-hidden="true"></span>
+          <div class="stat-item"><span class="stat-val is-red">98%</span><span class="stat-lbl">Client Retention</span></div>
+          <span class="stat-sep" aria-hidden="true"></span>
+          <div class="stat-item"><span class="stat-val">14+</span><span class="stat-lbl">Global Partners</span></div>
+          <span class="stat-sep" aria-hidden="true"></span>
+          <div class="stat-item"><span class="stat-val is-green">TUNIS → GLOBAL</span><span class="stat-lbl">Boutique Studio</span></div>
+          <span class="stat-sep" aria-hidden="true"></span>
+        </div>
+        <div class="stats-marquee-group" aria-hidden="true">
+          <div class="stat-item"><span class="stat-val is-red">24+</span><span class="stat-lbl">Shipped Products</span></div>
+          <span class="stat-sep"></span>
+          <div class="stat-item"><span class="stat-val">60 FPS</span><span class="stat-lbl">WebGL &amp; UI Standard</span></div>
+          <span class="stat-sep"></span>
+          <div class="stat-item"><span class="stat-val is-green">100%</span><span class="stat-lbl">Custom Sharp Code</span></div>
+          <span class="stat-sep"></span>
+          <div class="stat-item"><span class="stat-val">&lt; 0.4s</span><span class="stat-lbl">Avg Load Speed</span></div>
+          <span class="stat-sep"></span>
+          <div class="stat-item"><span class="stat-val is-red">98%</span><span class="stat-lbl">Client Retention</span></div>
+          <span class="stat-sep"></span>
+          <div class="stat-item"><span class="stat-val">14+</span><span class="stat-lbl">Global Partners</span></div>
+          <span class="stat-sep"></span>
+          <div class="stat-item"><span class="stat-val is-green">TUNIS → GLOBAL</span><span class="stat-lbl">Boutique Studio</span></div>
+          <span class="stat-sep"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work — Horizontal Projects Row -->
+    <section id="work" class="work-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Previous Work &amp; Designs</h2>
+          </div>
+        </div>
+
+        <div class="work-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by discipline">
+            <button class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" type="button"><span>All</span><span class="filter-count" data-count-for="all">06</span></button>
+            <button class="filter-tab" data-filter="engineering" role="tab" aria-selected="false" type="button"><span>Web &amp; 3D</span><span class="filter-count" data-count-for="engineering">02</span></button>
+            <button class="filter-tab" data-filter="design" role="tab" aria-selected="false" type="button"><span>UI</span><span class="filter-count" data-count-for="design">02</span></button>
+            <button class="filter-tab" data-filter="brand" role="tab" aria-selected="false" type="button"><span>Brand</span><span class="filter-count" data-count-for="brand">02</span></button>
+          </div>
+
+          <div class="row-nav-controls">
+            <span id="row-counter" class="row-counter">06 PROJECTS</span>
+            <button id="row-prev" class="icon-btn" type="button" aria-label="Scroll projects left">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button id="row-next" class="icon-btn" type="button" aria-label="Scroll projects right">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-bleed smooth horizontal row -->
+      <div class="projects-row-wrapper">
+        <div id="projects-row" class="projects-row" tabindex="0" aria-label="Horizontal row of portfolio projects">
+          <!-- Populated dynamically from PROJECTS in main.js -->
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row-progress-track" aria-hidden="true">
+          <div id="row-progress-fill" class="row-progress-fill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="capabilities" class="capabilities-section">
+      <div class="container">
+        <h2 class="section-title">Sharp engineering meets tactile design.</h2>
+
+        <div class="capabilities-grid">
+          <article class="capability-col is-primary">
+            <h3 class="capability-title">Mobile Apps</h3>
+            <ul class="capability-list">
+              <li>Native iOS, Android &amp; cross-platform builds</li>
+              <li>React Native, Flutter &amp; offline-first sync</li>
+              <li>App Store launch, APIs &amp; push workflows</li>
+            </ul>
+          </article>
+
+          <article class="capability-col">
+            <h3 class="capability-title">Full-Stack &amp; Creative Dev</h3>
+            <ul class="capability-list">
+              <li>Interactive WebGL &amp; 3D product showcases</li>
+              <li>React, Next.js, TypeScript &amp; Node APIs</li>
+              <li>Sub-second performance optimization</li>
+            </ul>
+          </article>
+
+          <article class="capability-col">
+            <h3 class="capability-title">Product UI &amp; Design Systems</h3>
+            <ul class="capability-list">
+              <li>Fintech, SaaS &amp; audio tool interfaces</li>
+              <li>Tokenized Figma-to-code component kits</li>
+              <li>Interactive prototypes &amp; usability flows</li>
+            </ul>
+          </article>
+
+          <article class="capability-col">
+            <h3 class="capability-title">Brand Systems &amp; Packaging</h3>
+            <ul class="capability-list">
+              <li>Logo architecture &amp; brand guidelines</li>
+              <li>Packaging, stationery &amp; merch kits</li>
+              <li>Art direction for launches &amp; campaigns</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio CTA -->
+    <section id="studio" class="cta-section">
+      <div class="container">
+        <div class="cta-panel">
+          <div>
+            <h2 class="cta-title">Have a project that needs sharp code?</h2>
+            <p class="cta-copy">
+              Tunis, Tunisia · Reply within 24 hours.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <button id="open-brief-cta" class="btn btn-primary" type="button">Send a Project Brief</button>
+            <a href="mailto:hello@felfel.dev" class="btn btn-light-outline">hello@felfel.dev</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Felfel Dev Agency · Sharp Code from Tunis, Tunisia.</span>
+      <div class="footer-links">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span id="modal-project-index" style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-pepper); font-weight: 700;">PROJECT 01</span>
+        <button id="close-project-modal" class="icon-btn" type="button" aria-label="Close case study">✕</button>
+      </div>
+      <div class="modal-body">
+        <img id="modal-project-img" class="modal-hero-img" src="" alt="" />
+        <h3 id="modal-project-title" class="section-title" style="font-size: 2rem; margin-bottom: 10px;"></h3>
+        <p id="modal-project-desc" style="color: var(--text-secondary); font-size: 1rem; line-height: 1.65;"></p>
+
+        <div class="modal-meta-grid">
+          <div>
+            <div class="modal-meta-label">Client / Scope</div>
+            <div id="modal-project-client" class="modal-meta-val"></div>
+          </div>
+          <div>
+            <div class="modal-meta-label">Year</div>
+            <div id="modal-project-year" class="modal-meta-val"></div>
+          </div>
+          <div>
+            <div class="modal-meta-label">Key Outcome</div>
+            <div id="modal-project-impact" class="modal-meta-val" style="color: var(--accent-stem);"></div>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
+          <div id="modal-project-tags" class="tech-tags"></div>
+          <button id="modal-inquire-btn" class="btn btn-primary btn-sm" type="button">Build Something Similar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Start a Project Brief Modal -->
+  <div id="brief-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="brief-modal-title">
+    <div class="modal-dialog" style="max-width: 580px;">
+      <div class="modal-header">
+        <span id="brief-modal-title" style="font-family: var(--font-display); font-weight: 700; font-size: 1.1rem;">Start a Project with Felfel</span>
+        <button id="close-brief-modal" class="icon-btn" type="button" aria-label="Close inquiry dialog">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="brief-form" class="form-grid">
+          <div class="form-row-2">
+            <div>
+              <label class="field-label" for="brief-name">Your Name</label>
+              <input id="brief-name" class="field-input" type="text" required placeholder="Amine Ben Salem" />
+            </div>
+            <div>
+              <label class="field-label" for="brief-email">Email</label>
+              <input id="brief-email" class="field-input" type="email" required placeholder="amine@company.com" />
+            </div>
+          </div>
+          <div>
+            <label class="field-label" for="brief-service">What are we building?</label>
+            <select id="brief-service" class="field-input">
+              <option value="Mobile App (iOS & Android)">Mobile App (iOS &amp; Android)</option>
+              <option value="3D / Interactive Website">3D / Interactive Website</option>
+              <option value="Web Application & Engineering">Web Application &amp; Engineering</option>
+              <option value="Product UI & Design System">Product UI &amp; Design System</option>
+              <option value="Brand Identity & Packaging">Brand Identity &amp; Packaging</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="brief-notes">Project Details</label>
+            <textarea id="brief-notes" class="field-input" rows="4" required placeholder="Share your goals, timeline, and links..."></textarea>
+          </div>
+          <div id="brief-confirmation" class="form-confirmation"></div>
+          <button class="btn btn-primary" type="submit">Prepare Project Brief</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="./pepper3d.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
