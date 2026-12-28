@@ -891,8 +891,33 @@ a {
 }
 
 [data-theme='dark'] .cta-panel {
-  background: #141619;
-  border-color: var(--border-subtle);
+  background: #ffffff;
+  color: #0e0f11;
+  border-color: #e5e7eb;
+}
+
+[data-theme='dark'] .cta-panel .cta-copy {
+  color: #4e525a;
+}
+
+[data-theme='dark'] .cta-panel .btn-primary {
+  background: #d91921;
+  border-color: #d91921;
+  color: #ffffff;
+}
+
+[data-theme='dark'] .cta-panel .btn-primary:hover {
+  background: #b5141b;
+  border-color: #b5141b;
+}
+
+[data-theme='dark'] .cta-panel .btn-light-outline {
+  border-color: rgba(14, 15, 17, 0.28);
+  color: #0e0f11;
+}
+
+[data-theme='dark'] .cta-panel .btn-light-outline:hover {
+  border-color: #0e0f11;
 }
 
 .cta-panel .section-eyebrow {
