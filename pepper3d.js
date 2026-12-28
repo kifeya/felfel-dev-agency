@@ -280,9 +280,9 @@
       [0.95, 0.11, 0.14], // Front/Back: exact #F11B24
       [0.99, 0.24, 0.24], // Chamfer highlight catch
       [0.68, 0.06, 0.10], // Deep anodized crimson side wall
-      0.16,
-      0.22,
-      0.022
+      0.20,
+      0.25,
+      0.020
     );
 
     extrudeBeveledPiece(
@@ -290,9 +290,9 @@
       [0.11, 0.62, 0.33], // Front/Back: exact #1B9E54
       [0.20, 0.74, 0.43], // Chamfer highlight catch
       [0.07, 0.42, 0.22], // Deep emerald side wall
-      0.16,
-      0.22,
-      0.020
+      0.20,
+      0.25,
+      0.018
     );
 
     return faces;
@@ -313,8 +313,8 @@
       this.autoTurnBlend = 1;
       this.idleTimer = 0;
       this.wireframe = false;
-      this.baseYaw = -0.18;
-      this.basePitch = 0.08;
+      this.baseYaw = 0.52;
+      this.basePitch = 0.44;
       this.targetScrollTurn = 0;
       this.scrollTurn = 0;
       this.autoTurnOffset = 0;

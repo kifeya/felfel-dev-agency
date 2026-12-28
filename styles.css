@@ -356,7 +356,29 @@ a {
 }
 
 [data-theme='dark'] .stats-marquee-band {
-  background: #141619;
+  background: #ffffff;
+  color: #0e0f11;
+  border-color: #e5e7eb;
+}
+
+[data-theme='dark'] .stats-marquee-band .stat-val {
+  color: #0e0f11;
+}
+
+[data-theme='dark'] .stats-marquee-band .stat-val.is-red {
+  color: #d91921;
+}
+
+[data-theme='dark'] .stats-marquee-band .stat-val.is-green {
+  color: #1b9e54;
+}
+
+[data-theme='dark'] .stats-marquee-band .stat-lbl {
+  color: #4e525a;
+}
+
+[data-theme='dark'] .stats-marquee-band .stat-sep {
+  background: rgba(14, 15, 17, 0.22);
 }
 
 .stats-marquee-track {
