@@ -86,6 +86,7 @@
       year: '2026',
       client: 'Felfel Lab',
       impact: 'Radar coverage simulator & IoT solution',
+      confidential: true,
       image: './assets/wifi-cone-sim.jpg',
       summary: 'Radar coverage simulator and IoT solution for visualizing Wi-Fi signal cones, attenuation, dead zones, and spatial coverage across real environments.',
       details: 'Combines an interactive web-based radar coverage simulation (couverture radar) with IoT sensing workflows to model directional signal cones, test node placement, and analyze coverage zones before and after deployment.',
@@ -170,7 +171,10 @@
       card.setAttribute('data-project-id', proj.id);
       card.innerHTML = `
         <div class="project-media">
-          <img src="${proj.image}" alt="${proj.title} showcase" />
+          <div class="project-frame">
+            <img src="${proj.image}" alt="${proj.title} showcase" />
+            ${proj.confidential ? `<span class="confidential-badge" aria-label="Confidentiel"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg><span>Confidentiel</span></span>` : ''}
+          </div>
           <span class="project-index-badge">${proj.index}</span>
         </div>
         <div class="project-body">
@@ -284,9 +288,10 @@
     const img = document.getElementById('modal-project-img');
     img.src = proj.image;
     img.alt = `${proj.title} visual showcase`;
+    const confBadge = document.getElementById('modal-confidential-badge');
+    if (confBadge) confBadge.style.display = proj.confidential ? 'inline-flex' : 'none';
     document.getElementById('modal-project-title').textContent = proj.title;
     document.getElementById('modal-project-desc').textContent = proj.details;
-    document.getElementById('modal-project-client').textContent = proj.client;
     document.getElementById('modal-project-year').textContent = proj.year;
     document.getElementById('modal-project-impact').textContent = proj.impact;
     document.getElementById('modal-project-tags').innerHTML = proj.stack

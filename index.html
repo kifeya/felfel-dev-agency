@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="./styles.css?v=5" />
 </head>
 <body>
   <header class="site-header">
@@ -242,15 +242,20 @@
         <button id="close-project-modal" class="icon-btn" type="button" aria-label="Close case study">✕</button>
       </div>
       <div class="modal-body">
-        <img id="modal-project-img" class="modal-hero-img" src="" alt="" />
+        <div class="modal-hero-frame">
+          <img id="modal-project-img" class="modal-hero-img" src="" alt="" />
+          <span id="modal-confidential-badge" class="confidential-badge" style="display: none;" aria-label="Confidentiel">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span>Confidentiel</span>
+          </span>
+        </div>
         <h3 id="modal-project-title" class="section-title" style="font-size: 2rem; margin-bottom: 10px;"></h3>
         <p id="modal-project-desc" style="color: var(--text-secondary); font-size: 1rem; line-height: 1.65;"></p>
 
         <div class="modal-meta-grid">
-          <div>
-            <div class="modal-meta-label">Client / Scope</div>
-            <div id="modal-project-client" class="modal-meta-val"></div>
-          </div>
           <div>
             <div class="modal-meta-label">Year</div>
             <div id="modal-project-year" class="modal-meta-val"></div>
@@ -311,6 +316,6 @@
   </div>
 
   <script src="./pepper3d.js?v=2"></script>
-  <script src="./main.js?v=11"></script>
+  <script src="./main.js?v=12"></script>
 </body>
 </html>

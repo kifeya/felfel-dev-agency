@@ -651,13 +651,39 @@ a {
   border-radius: 0;
 }
 
+.project-frame {
+  position: relative;
+  width: 100%;
+}
+
 .project-media img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  display: block;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
   pointer-events: none;
+}
+
+.confidential-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 8px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-pepper);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1;
 }
 
 .project-body {
@@ -1031,18 +1057,24 @@ a {
   padding: 28px;
 }
 
+.modal-hero-frame {
+  position: relative;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
 .modal-hero-img {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
+  display: block;
   border-radius: var(--radius-sm);
-  margin-bottom: 24px;
   border: 1px solid var(--border-subtle);
 }
 
 .modal-meta-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   padding: 18px 0;
   margin: 20px 0 24px;
