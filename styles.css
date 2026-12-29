@@ -1139,13 +1139,13 @@ a {
     gap: 8px;
   }
   .filter-tabs {
-    gap: 4px;
+    gap: 3px;
   }
   .filter-tab {
     height: 32px;
-    padding: 0 8px;
-    gap: 5px;
-    font-size: 0.75rem;
+    padding: 0 7px;
+    gap: 4px;
+    font-size: 0.72rem;
   }
   .filter-count {
     display: none;
