@@ -101,7 +101,7 @@
       year: '2026',
       client: 'Felfel Dev Agency',
       impact: 'Full physical + digital identity suite',
-      image: './assets/felfel-brand.jpg',
+      image: './assets/felfel-brand.jpg?v=2',
       summary: 'Our razor-sharp angular chili emblem translated seamlessly across hoodies, tees, kraft packaging, notebooks, and 3D web.',
       details: 'Rooted in the Tunisian word for pepper, the identity pairs a sharp boomerang-angled crimson chili (#F11B24) and sawtooth hooked green calyx (#1B9E54) against matte black and warm unbleached cotton.',
       stack: ['Logo Design', 'Packaging', 'Merch Kit', '3D Emblem']
