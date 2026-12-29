@@ -82,14 +82,14 @@
       index: '06',
       title: 'WiFi Cone Sim',
       category: 'web',
-      categoryLabel: 'Web App · 3D Simulation',
+      categoryLabel: 'Web App · IoT & Radar Sim',
       year: '2026',
       client: 'Felfel Lab',
-      impact: 'Interactive spatial signal visualizer',
+      impact: 'Radar coverage simulator & IoT solution',
       image: './assets/wifi-cone-sim.jpg',
-      summary: 'Browser-based 3D Wi-Fi coverage simulator modeling geometric signal cones, wall attenuation, and multi-band interference across floorplans.',
-      details: 'Combines an isometric architectural viewport with crisp real-time controls to test router placement, signal reach, and dead zones directly in the browser.',
-      stack: ['WebGL', '3D Math', 'Simulation', 'Technical UI']
+      summary: 'Radar coverage simulator and IoT solution for visualizing Wi-Fi signal cones, attenuation, dead zones, and spatial coverage across real environments.',
+      details: 'Combines an interactive web-based radar coverage simulation (couverture radar) with IoT sensing workflows to model directional signal cones, test node placement, and analyze coverage zones before and after deployment.',
+      stack: ['IoT', 'Radar Coverage', '3D Simulation', 'Web App']
     },
     {
       id: 'felfel-brand',
