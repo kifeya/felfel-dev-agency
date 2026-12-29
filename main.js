@@ -43,11 +43,11 @@
       categoryLabel: 'Mobile App · 3D Chess',
       year: '2026',
       client: 'Felfel Studio',
-      impact: 'Minimal architectural 3D chessboard',
-      image: './assets/chess-3d-app.jpg',
-      summary: 'Flutter 3D chess app UI combining sculpted matte-obsidian and ivory pieces with tactile board controls and distraction-free focus.',
-      details: 'Designed with calm stone-and-monochrome aesthetics, crisp turn indicators, and clear spatial readability on compact mobile viewports.',
-      stack: ['Flutter', '3D UI', 'Touch Controls', 'Design System']
+      impact: 'Live 0°–45° 3D board tilt control',
+      image: './assets/chess-3d-app.jpg?v=2',
+      summary: 'Flutter 3D chess app UI with a dark monochrome board, sculpted pieces, real-time 0°–45° board tilt slider, ELO opponents, and live match clocks.',
+      details: 'Built for distraction-free focus with smooth perspective board tilt controls, crisp high-contrast black-and-white squares, mint-green active indicators, and quick-access bottom actions for chat, analysis, move log, and resign.',
+      stack: ['Flutter', '3D UI', 'Perspective Tilt', 'ELO Matchmaking']
     },
     {
       id: 'casefile-noir',
