@@ -1,6 +1,6 @@
 # Felfel Dev Agency
 
-**Sharp Code. Zero Fluff.**
+**Sharp Code, Zero Fluff.**
 
 Portfolio website for **Felfel Dev Agency** (Tunis, Tunisia) featuring an interactive 3D beveled logo, live scrolling stats bar with digit scramble motion, filterable horizontal project archive, and minimal monochrome light/dark themes.
 
