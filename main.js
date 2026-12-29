@@ -92,18 +92,18 @@
       stack: ['WebGL', '3D Math', 'Simulation', 'Technical UI']
     },
     {
-      id: 'lifted',
+      id: 'felfel-brand',
       index: '07',
-      title: 'LIFTED',
+      title: 'Felfel Brand System',
       category: 'brand',
-      categoryLabel: 'Brand & E-Commerce',
+      categoryLabel: 'Brand & Identity',
       year: '2026',
-      client: 'LIFTED',
-      impact: 'End-to-end brand & digital storefront',
-      image: './assets/lifted-brand.jpg',
-      summary: 'End-to-end brand identity and responsive digital storefront for a Tunisian female-lifter fitness gear brand, featuring a bordeaux-and-cream palette and campaign direction.',
-      details: 'Crafted a distinctive bordeaux-and-cream visual identity and bespoke monogram logo, a product-first storefront for wrist wraps, lifting straps, and ankle straps, mobile-first conversion UX for Instagram and TikTok traffic, and launch campaign direction.',
-      stack: ['Brand Identity', 'UI/UX Design', 'E-Commerce', 'Campaign Direction']
+      client: 'Felfel Dev Agency',
+      impact: 'Full physical + digital identity suite',
+      image: './assets/felfel-brand.jpg',
+      summary: 'Our razor-sharp angular chili emblem translated seamlessly across hoodies, tees, kraft packaging, notebooks, and 3D web.',
+      details: 'Rooted in the Tunisian word for pepper, the identity pairs a sharp boomerang-angled crimson chili (#F11B24) and sawtooth hooked green calyx (#1B9E54) against matte black and warm unbleached cotton.',
+      stack: ['Logo Design', 'Packaging', 'Merch Kit', '3D Emblem']
     }
   ];
 
