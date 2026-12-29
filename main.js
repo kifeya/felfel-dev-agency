@@ -26,14 +26,14 @@
       index: '02',
       title: 'COPA',
       category: 'mobile',
-      categoryLabel: 'Mobile App · 5-0 Tunisie',
+      categoryLabel: 'Mobile App · Football Game',
       year: '2026',
       client: 'Felfel Studio',
-      impact: 'Tunisian classic reimagined for mobile',
-      image: './assets/cinq-zero-tunisie.jpg',
-      summary: '5-0 Tunisie : Édition Prestige — a refined digital edition of the beloved Tunisian card game pairing dark obsidian art direction with crisp geometric card play.',
-      details: 'Crafted around Tunisian tabletop heritage with custom prestige card framing, restrained crimson and gold accents, and responsive round-flow state handling.',
-      stack: ['Flutter', 'Game Logic', 'UI Direction', 'iOS & Android']
+      impact: '6 leagues, 289 clubs & 1v1 duels',
+      image: './assets/cinq-zero-tunisie.jpg?v=2',
+      summary: '5-0 Tunisie : Édition Prestige — Flutter football draft and match-simulation game with 6 leagues, 289 clubs, FR/AR/EN support, season roulette, and 1v1 friend duels.',
+      details: 'Pairs a dark tactical hub (Coupe COPA, room-code 1v1 duels, daily chests, and boutique) with an interactive 4-3-3 season roulette squad builder and live pitch simulation featuring possession, shots, and clickable match highlights.',
+      stack: ['Flutter', 'Match Engine', '1v1 Duels', 'FR / AR / EN']
     },
     {
       id: '216-chess',
