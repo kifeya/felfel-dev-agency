@@ -15,11 +15,11 @@
       categoryLabel: 'Mobile App · Gamified Loyalty',
       year: '2026',
       client: 'Felfel Studio',
-      impact: 'Stamp cards, streaks & reward tiers',
-      image: './assets/loyalty-app.jpg',
-      summary: 'Flutter gamified loyalty app featuring digital stamp cards, daily activity streaks, progress tiers, and instant reward tracking.',
-      details: 'Structured for clean scalability with modular feature layers, crisp progress feedback, and minimal monochrome card hierarchy so users always see their next reward clearly.',
-      stack: ['Flutter', 'Dart', 'App Architecture', 'Mobile UI']
+      impact: 'Daily streaks, chests & QR coupons',
+      image: './assets/loyalty-app.jpg?v=2',
+      summary: 'Flutter gamified loyalty app featuring local drops, daily streaks, Bronze/Silver/Gold Kanz Chests, Tunisian challenges, mini-games, and instant QR coupons.',
+      details: 'Built with modular Flutter architecture pairing an engaging Games hub (daily streaks, chest progression, Tunisian Challenges in Derja/FR/EN, and 8 playable arcade games) with a clean My Coupons wallet for cafés, restaurants, and bakeries.',
+      stack: ['Flutter', 'Dart', 'Gamification', 'QR Coupons']
     },
     {
       id: 'copa',
