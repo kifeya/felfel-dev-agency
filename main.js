@@ -54,14 +54,14 @@
       index: '04',
       title: 'CaseFile Noir',
       category: 'mobile',
-      categoryLabel: 'Mobile App · Interactive Fiction',
+      categoryLabel: 'Mobile App · Detective Game',
       year: '2026',
       client: 'Felfel Studio',
-      impact: 'Noir detective narrative experience',
-      image: './assets/casefile-noir.jpg',
-      summary: 'Atmospheric detective mystery Flutter app built around confidential case files, suspect logs, clue tracking, and high-contrast dark typography.',
-      details: 'Balances editorial suspense with structured mobile navigation—organizing evidence folders, active leads, and story progression into fast, scannable views.',
-      stack: ['Flutter', 'Dark UI', 'Story Flows', 'Dart']
+      impact: 'Interactive Tunisian noir mysteries',
+      image: './assets/casefile-noir.jpg?v=2',
+      summary: 'Noir detective mystery Flutter app featuring leather case dossiers set across Tunisia, independent TN/FR/EN language toggles, suspect interrogation files, and confidential evidence boards.',
+      details: 'Pairs a dark investigator desk (Cases 001–005 spanning Sidi Bou Said, Carthage, and Sousse) with tactile paper character files, pinned Polaroid photos, live suspect ratings, USB CCTV clips, and chat-log evidence.',
+      stack: ['Flutter', 'TN / FR / EN', 'Evidence UI', 'Story Flows']
     },
     {
       id: 'beans-tn',
