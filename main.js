@@ -72,9 +72,9 @@
       year: '2026',
       client: 'Beans.tn',
       impact: 'Multi-tenant café loyalty & arcade',
-      image: './assets/beans-tn.jpg?v=2',
-      summary: 'Gamified coffee shop loyalty & arcade web app with Rotate, XO, and 2048 mini-games, QR-based P2P Bean transfers, custom café URLs, and PostGIS proximity alerts.',
-      details: 'Engineered with React, Vite, Tailwind CSS, Supabase, PostgreSQL, and PostGIS spatial indexing. Gives each café a branded URL (beans.tn/cafename), secure Row-Level Security wallet ledgers for peer-to-peer Bean transfers, and proximity push notifications.',
+      image: './assets/beans-tn.jpg?v=3',
+      summary: 'Gamified coffee shop loyalty, spatial radar & arcade web app with daily games, QR P2P Bean transfers, Apple Wallet passes, custom café URLs, and 100m proximity alerts.',
+      details: 'Engineered with React, Vite, Tailwind CSS, Supabase, PostgreSQL, and PostGIS spatial indexing. Gives each partner café a branded URL (beans.tn/espressolab, beans.tn/benrahim, beans.tn/cosmitto), Owner Studio management, Apple Wallet passes, and background proximity tracking.',
       stack: ['React', 'Supabase', 'PostGIS', 'Tailwind CSS']
     },
     {
